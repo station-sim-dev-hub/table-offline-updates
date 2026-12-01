@@ -1,7 +1,7 @@
 {
- "versionCode": 29,
- "versionName": "3.8",
- "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/table-offline-updates/main/TableOffline-3.8.apk",
- "sha256": "fd431936bf29fde4ecc8470df40ad4c84c207cec01b5d5230bb87c3534dd7391",
- "notes": "في ساحة البقاء: لا يهاجم الروبوت إلا بعد أن تصل طاقتك وطاقته إلى الحد الكامل، وقبل ذلك يجمع الطاقة ويسحب ويعالج فقط. وصوت سحب الروبوت صار نفس صوت سحبك. وعند بداية دورك يُسمع صوت بداية الدور."
+ "versionCode": 30,
+ "versionName": "3.9",
+ "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/table-offline-updates/main/TableOffline-3.9.apk",
+ "sha256": "613e55df59ed09812c86f9fdb4866826471e76421781f5ea5b7bcd7f4f148dbc",
+ "notes": "في ساحة البقاء: صوت سحب الروبوت وبطاقات السحب صار الصوت الذي اخترته. وعند بداية دورك يُسمع صوت بداية الدور فقط."
 }
