@@ -1,7 +1,7 @@
 {
- "versionCode": 24,
- "versionName": "3.3",
- "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/table-offline-updates/main/TableOffline-3.3.apk",
- "sha256": "56c657ab42862e236a6bec233ee41f0976df3444f9fe1e79665240bd6cef0714",
- "notes": "تم تصحيح خطأ في الروبوتات."
+ "versionCode": 25,
+ "versionName": "3.4",
+ "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/table-offline-updates/main/TableOffline-3.4.apk",
+ "sha256": "356ffeffe36a017799027a9e0db3a14b839824d4d9e60436a27cd7b849ce7eb6",
+ "notes": "تمت إضافة ساحة البقاء."
 }
