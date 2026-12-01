@@ -1,7 +1,7 @@
 {
- "versionCode": 20,
- "versionName": "2.9",
- "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/table-offline-updates/main/TableOffline-2.9.apk",
- "sha256": "f8822e20f64c227fdb2f74ec201bcc0050f06875a349abbb890f018af2031e9d",
- "notes": "تم تصليح صوت الخسارة في كل الألعاب، وأصبح ضحكة أو صوت الراوتر فقط. وفي ألف ميل: الضغطة العادية على الورقة تلعبها فقط ولا ترميها، والرمي بالضغطة المطولة، وإذا نسيت وأنت في الاتجاه المعاكس ولعبت ورقة مسافة ترجع للوراء كما في تيبل إكس."
+ "versionCode": 21,
+ "versionName": "3.0",
+ "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/table-offline-updates/main/TableOffline-3.0.apk",
+ "sha256": "090a74af9dc75f32ca2f5f61e853136be529c7dfc0a13fcb1c2f96b9abe6bc99",
+ "notes": "تمت إضافة سطر الإشراف في قائمة المطور: تم الإشراف على هذه اللعبة بواسطة المطور حسن عواد والدكتور محمد تامر."
 }
