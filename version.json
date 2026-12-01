@@ -1,7 +1,7 @@
 {
- "versionCode": 35,
- "versionName": "3.14",
- "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/table-offline-updates/main/TableOffline-3.14.apk",
- "sha256": "991cf56bec4703be3fe75234c1969082165b6ee66bbf0b5966b38476e9b6689d",
- "notes": "في ساحة البقاء: إذا لم يكن عند الروبوت ما يلعبه ينتظر وقتا طبيعيا ثم يسحب ويسلم الدور. وصوت السحب يأتي بعد انتهاء أصوات البطاقات. وأُزيل الضرر التلقائي بعد 40 دورا، فلا تنتهي اللعبة بسبب السحب المستمر."
+ "versionCode": 36,
+ "versionName": "3.15",
+ "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/table-offline-updates/main/TableOffline-3.15.apk",
+ "sha256": "ffd089e8956343dad1bdc900363769b5ab05db6d05c754e49335bd316db29b15",
+ "notes": "زر إيقاف اللعب صار يحتاج ضغطتين خلال ثلاث ثواني في كل الألعاب. وأُزيل صوت النقرة بعد رسالة عدم إمكانية اللعب، وتبقى الرسالة المنطوقة."
 }
