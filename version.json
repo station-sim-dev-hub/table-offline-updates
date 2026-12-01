@@ -1,7 +1,7 @@
 {
- "versionCode": 26,
- "versionName": "3.5",
- "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/table-offline-updates/main/TableOffline-3.5.apk",
- "sha256": "dd4ae091a30c56e3b2405e4618d180aea358881676f9160310ecf4ffbcbf5784",
- "notes": "تم تصحيح قواعد وأسماء بطاقات ساحة البقاء، وإصلاح قراءة الطاقة."
+ "versionCode": 27,
+ "versionName": "3.6",
+ "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/table-offline-updates/main/TableOffline-3.6.apk",
+ "sha256": "059c1ed15bcd983611d05a4b87a96b703015c10de1c8a8a3808b0a57e26abe01",
+ "notes": "تحسينات في ساحة البقاء: صوت السحب للروبوتات، ومدة التجميد والتأثيرات، وقراءة طاقتك وطاقة الخصوم. وصارت قائمة اختيار الروبوتات واحدة للأولاد والبنات في كل الألعاب."
 }
