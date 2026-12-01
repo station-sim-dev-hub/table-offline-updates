@@ -1,7 +1,7 @@
 {
- "versionCode": 34,
- "versionName": "3.13",
- "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/table-offline-updates/main/TableOffline-3.13.apk",
- "sha256": "115f462d953e3a84b0ebe64627b6499d85c6abd935774c5c298b9bd31123c86f",
- "notes": "في ساحة البقاء: السحب صار آخر خطوة في الدور بعد لعب البطاقات، ويُسمع صوت السحب عندها لك وللروبوت. ويبدأ دورك بصوت بداية الدور فقط، ويُسمع بعد انتهاء سحب الروبوت بجزء من الثانية."
+ "versionCode": 35,
+ "versionName": "3.14",
+ "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/table-offline-updates/main/TableOffline-3.14.apk",
+ "sha256": "991cf56bec4703be3fe75234c1969082165b6ee66bbf0b5966b38476e9b6689d",
+ "notes": "في ساحة البقاء: إذا لم يكن عند الروبوت ما يلعبه ينتظر وقتا طبيعيا ثم يسحب ويسلم الدور. وصوت السحب يأتي بعد انتهاء أصوات البطاقات. وأُزيل الضرر التلقائي بعد 40 دورا، فلا تنتهي اللعبة بسبب السحب المستمر."
 }
