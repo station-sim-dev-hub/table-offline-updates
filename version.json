@@ -1,7 +1,7 @@
 {
- "versionCode": 33,
- "versionName": "3.12",
- "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/table-offline-updates/main/TableOffline-3.12.apk",
- "sha256": "64be311cbdee52577732e9d52e39887deb93268ee67e606f421b9f81200217fc",
- "notes": "في ساحة البقاء: الروبوت يلعب بطاقات الطاقة أولا ما دامت طاقته ناقصة ولا ينهي دوره وفي يده بطاقة طاقة يستطيع لعبها. وانتقال الدور بينك وبين الروبوت صار فوريا بلا انتظار، وحركات الروبوت نفسها بسرعتها العادية."
+ "versionCode": 34,
+ "versionName": "3.13",
+ "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/table-offline-updates/main/TableOffline-3.13.apk",
+ "sha256": "115f462d953e3a84b0ebe64627b6499d85c6abd935774c5c298b9bd31123c86f",
+ "notes": "في ساحة البقاء: السحب صار آخر خطوة في الدور بعد لعب البطاقات، ويُسمع صوت السحب عندها لك وللروبوت. ويبدأ دورك بصوت بداية الدور فقط، ويُسمع بعد انتهاء سحب الروبوت بجزء من الثانية."
 }
