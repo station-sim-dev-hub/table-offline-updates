@@ -1,7 +1,7 @@
 {
- "versionCode": 27,
- "versionName": "3.6",
- "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/table-offline-updates/main/TableOffline-3.6.apk",
- "sha256": "059c1ed15bcd983611d05a4b87a96b703015c10de1c8a8a3808b0a57e26abe01",
- "notes": "تحسينات في ساحة البقاء: صوت السحب للروبوتات، ومدة التجميد والتأثيرات، وقراءة طاقتك وطاقة الخصوم. وصارت قائمة اختيار الروبوتات واحدة للأولاد والبنات في كل الألعاب."
+ "versionCode": 28,
+ "versionName": "3.7",
+ "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/table-offline-updates/main/TableOffline-3.7.apk",
+ "sha256": "aeb6600489730dfcfb7987b60aa9ebce9a0230aeb4f006e5baa0394578630e09",
+ "notes": "تم إصلاح التجميد: اللاعب المجمد يخسر دوره كاملا. وأُزيل نطق الدور للروبوتات ولك. وأصبح صوت سحب الروبوت مثل صوتك. وبعد تأكيد عدد الروبوتات تظهر قائمة: اختيار الروبوت، أو اللعب مع روبوت عشوائي. والسحب لليسار في ساحة البقاء يقرأ أرقام الطاقة فقط."
 }
