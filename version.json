@@ -1,7 +1,7 @@
 {
- "versionCode": 21,
- "versionName": "3.0",
- "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/table-offline-updates/main/TableOffline-3.0.apk",
- "sha256": "090a74af9dc75f32ca2f5f61e853136be529c7dfc0a13fcb1c2f96b9abe6bc99",
- "notes": "تمت إضافة سطر الإشراف في قائمة المطور: تم الإشراف على هذه اللعبة بواسطة المطور حسن عواد والدكتور محمد تامر."
+ "versionCode": 22,
+ "versionName": "3.1",
+ "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/table-offline-updates/main/TableOffline-3.1.apk",
+ "sha256": "b1f8463c30d24c55dccfbddb461730fc5db9220093d659e121fd7da0b49c78c7",
+ "notes": "تم تغيير طريقة التحديث: الآن يتم تنزيل التحديث داخل اللعبة وتثبيته مباشرة بدون فتح المتصفح."
 }
