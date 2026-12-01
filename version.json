@@ -1,7 +1,7 @@
 {
- "versionCode": 23,
- "versionName": "3.2",
- "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/table-offline-updates/main/TableOffline-3.2.apk",
- "sha256": "8fbf6104758401de3d5f0c7ec7c4d03d5c9835b7acddc9c256041ad86c4af229",
- "notes": "تم تغيير اسم اللعبة داخل التطبيق إلى Table Offline. وأضفنا قائمة اختيار الروبوتات: اللعب بفريقين أو ضد روبوت واحد أو روبوتين، مع زر تأكيد، وزر لاختيار روبوت ولد أو بنت بجانب ابدأ اللعبة. وأصبحت سرعة الروبوتات عادية تلقائيا، وخيار السرعة انتقل إلى الإعدادات. والتحكم في الصوت صار شريطا تحركه للأعلى والأسفل بدل أزرار المستويات."
+ "versionCode": 24,
+ "versionName": "3.3",
+ "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/table-offline-updates/main/TableOffline-3.3.apk",
+ "sha256": "56c657ab42862e236a6bec233ee41f0976df3444f9fe1e79665240bd6cef0714",
+ "notes": "تم تصحيح خطأ في الروبوتات."
 }
