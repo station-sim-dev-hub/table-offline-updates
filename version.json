@@ -1,7 +1,7 @@
 {
- "versionCode": 36,
- "versionName": "3.15",
- "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/table-offline-updates/main/TableOffline-3.15.apk",
- "sha256": "ffd089e8956343dad1bdc900363769b5ab05db6d05c754e49335bd316db29b15",
- "notes": "زر إيقاف اللعب صار يحتاج ضغطتين خلال ثلاث ثواني في كل الألعاب. وأُزيل صوت النقرة بعد رسالة عدم إمكانية اللعب، وتبقى الرسالة المنطوقة."
+  "versionCode": 37,
+  "versionName": "3.16",
+  "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/table-offline-updates/main/TableOffline-3.16.apk",
+  "sha256": "26288465387b1d1e9bb77906240c58b7c50994016c61ffaf9eaddf834047f0c0",
+  "notes": "تحسين دور الروبوت في لعبة ١٠٠٠ ميل: يسحب ورقة ثم يلعب أو يرمي ثم يعود الدور إليك فورًا. وإصلاح التحديث: يتحقق عند العودة للتطبيق ويذكّرك حتى تثبّته، وزر جديد في الإعدادات: البحث عن تحديث."
 }
