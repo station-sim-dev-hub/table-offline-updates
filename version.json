@@ -1,7 +1,7 @@
 {
-  "versionCode": 37,
-  "versionName": "3.16",
-  "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/table-offline-updates/main/TableOffline-3.16.apk",
-  "sha256": "26288465387b1d1e9bb77906240c58b7c50994016c61ffaf9eaddf834047f0c0",
-  "notes": "تحسين دور الروبوت في لعبة ١٠٠٠ ميل: يسحب ورقة ثم يلعب أو يرمي ثم يعود الدور إليك فورًا. وإصلاح التحديث: يتحقق عند العودة للتطبيق ويذكّرك حتى تثبّته، وزر جديد في الإعدادات: البحث عن تحديث."
+  "versionCode": 40,
+  "versionName": "3.19",
+  "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/table-offline-updates/main/TableOffline-3.19.apk",
+  "sha256": "f55cb1d78c5c533b8b5395ebc09f7698da32f42e6171da38868fdc2982c3c4b6",
+  "notes": "تمت إضافة لعبة سكوبا وإصلاح خطأ في الروبوتات. وإصلاح تنزيل التحديث: يكمل تلقائيًا إذا انقطع الاتصال، وفيه زر إلغاء. وصوت التنبيه يعمل فور ظهور التحديث."
 }
