@@ -1,7 +1,7 @@
 {
-  "versionCode": 40,
-  "versionName": "3.19",
-  "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/table-offline-updates/main/TableOffline-3.19.apk",
-  "sha256": "f55cb1d78c5c533b8b5395ebc09f7698da32f42e6171da38868fdc2982c3c4b6",
-  "notes": "تمت إضافة لعبة سكوبا وإصلاح خطأ في الروبوتات. وإصلاح تنزيل التحديث: يكمل تلقائيًا إذا انقطع الاتصال، وفيه زر إلغاء. وصوت التنبيه يعمل فور ظهور التحديث."
+  "versionCode": 41,
+  "versionName": "3.20",
+  "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/table-offline-updates/main/TableOffline-3.20.apk",
+  "sha256": "5dcb70d96c7a5e52c78935507d0161aaff429a1896768bcc30e872e7d7526eea",
+  "notes": "يوجد تحديث جديد. تحسين جودة الصوت في كل الألعاب. وضع التركيز لا يقفز ويقرأ ما لعبه كل لاعب. أسماء اللاعبين في كل الأحداث. لعبة جديدة: قافلة الواحة. خيار أقصى طاقة في ساحة البقاء."
 }
