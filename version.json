@@ -1,7 +1,7 @@
 {
-  "versionCode": 41,
-  "versionName": "3.20",
-  "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/table-offline-updates/main/TableOffline-3.20.apk",
-  "sha256": "5dcb70d96c7a5e52c78935507d0161aaff429a1896768bcc30e872e7d7526eea",
-  "notes": "تحسين جودة الصوت في كل الألعاب. وضع التركيز لا يقفز ويقرأ ما لعبه كل لاعب. أسماء اللاعبين في كل الأحداث. لعبة جديدة: قافلة الواحة. وخيار أقصى طاقة في ساحة البقاء."
+  "versionCode": 42,
+  "versionName": "3.21",
+  "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/table-offline-updates/main/TableOffline-3.21.apk",
+  "sha256": "0bf502a54b1a8e1584fbb4e83b2ed6a7fed751c3bdc5165c40ba1ed1b1347525",
+  "notes": "أصلحنا خطأ فني"
 }
