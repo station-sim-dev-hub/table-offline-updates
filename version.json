@@ -1,7 +1,7 @@
 {
-  "versionCode": 42,
-  "versionName": "3.21",
-  "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/table-offline-updates/main/TableOffline-3.21.apk",
-  "sha256": "0bf502a54b1a8e1584fbb4e83b2ed6a7fed751c3bdc5165c40ba1ed1b1347525",
-  "notes": "أصلحنا خطأ فني"
+  "versionCode": 43,
+  "versionName": "3.22",
+  "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/table-offline-updates/main/TableOffline-3.22.apk",
+  "sha256": "6e8b697dfa34d0e226c23e4f27b94623a862926497f3cb7e9b75f3e3a6b34bee",
+  "notes": "تم إضافة لعبة جديدة للعبة المنقلة وإصلاح أخطاء جديدة تم التركيز عليها بواسطة المطورين"
 }
