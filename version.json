@@ -1,7 +1,7 @@
 {
-  "versionCode": 44,
-  "versionName": "3.23",
-  "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/table-offline-updates/main/TableOffline-3.23.apk",
-  "sha256": "f7e165f934d49d77920c8177911e8906398f0f153fdd530a7fad0f2dd269666b",
-  "notes": "تحسين صوت كل الألعاب وإضافة لعبة كونكت فور"
+  "versionCode": 45,
+  "versionName": "3.24",
+  "apkUrl": "https://raw.githubusercontent.com/station-sim-dev-hub/table-offline-updates/main/TableOffline-3.24.apk",
+  "sha256": "d0e7886855b1c65f09ab904c11762189ee2c198a9866865ebf36587ba87779a0",
+  "notes": "إصلاح الصوت: الأصوات رجعت زي ما كانت، والمستوى أعلى."
 }
